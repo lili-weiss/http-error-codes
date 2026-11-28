@@ -23,37 +23,37 @@
         },
         "notfound": {
             "title": "Oje! 404 - Seite nicht gefunden",
-            "h2": "Oje! Verirrt?",
+            "h2": "Oje! Spurlos verschwunden?",
             "text": [
-                "Unser kleines Such-Monster hat überall gesucht, aber diese Seite scheint einfach unauffindbar zu sein. Vielleicht hat sie sich versteckt?",
+                "Unser kleines Detektiv-Monster hat die Karomütze aufgesetzt, die große Lupe gezückt und jede Fußspur verfolgt – doch wo eigentlich eine Seite sein sollte, ist nur noch ein gestricheltes Nichts!",
                 "Für diesen Statuscode hat unser kleines Monster (noch) keine Seite erstellt, daher siehst du diese Seite."
             ],
             "btn": "Bring mich nach Hause",
             "info_link": "Wie kann ich diesen Statuscode hinzufügen?",
-            "modal_title": "Was bedeutet \"404 Not Found\"?",
-            "modal_html": "<p>Ein 404-Fehler bedeutet, dass der Server deine Anfrage verstanden hat, aber die angeforderte Seite nicht gefunden werden konnte. Das kann verschiedene Gründe haben:</p><ul><li>Die URL wurde falsch eingegeben.</li><li>Die Seite wurde gelöscht oder verschoben.</li><li>Der Link zu dieser Seite ist veraltet.</li></ul><p>Hier bedeutet diese Seite, dass wir für den von dir gesuchten Statuscode wirklich noch keine Fehlerseite erstellt haben.</p><p><strong>Was kannst du tun?</strong><br>Du kannst uns helfen, diese Seite zu erstellen! Schreib uns eine E-Mail mit dem Statuscode (und vielleicht sogar schon einer Idee für das Monster) an <a target=\"_blank\" href=\"mailto:errors@liliweiss.dev\">errors@liliweiss.dev</a>.</p>"
+            "modal_title": "Was bedeutet „404 Not Found“?",
+            "modal_html": "<p>Ein 404-Fehler bedeutet, dass der Server deine Anfrage verstanden hat, aber die angeforderte Seite nicht gefunden werden konnte. Das kann verschiedene Gründe haben:</p><ul><li>Die URL wurde falsch eingegeben.</li><li>Die Seite wurde gelöscht oder verschoben.</li><li>Der Link zu dieser Seite ist veraltet.</li></ul><p>Hier bedeutet diese Seite, dass wir für den von dir gesuchten Statuscode wirklich noch keine eigene Seite erstellt haben.</p><p><strong>Was kannst du tun?</strong><br>Du kannst uns helfen, diese Seite zu erstellen! Schreib uns eine E-Mail mit dem Statuscode (und vielleicht sogar schon einer Idee für das Monster) an <a target=\"_blank\" href=\"mailto:errors@liliweiss.dev\">errors@liliweiss.dev</a>.</p>"
         },
         "400": {
-            "title": "Huch! 400 - Bad Request",
-            "h2": "Huch? Was war das?",
+            "title": "Kauderwelsch! 400 - Bad Request",
+            "h2": "Äh … was steht da?!",
             "text": [
-                "Unser kleines Monster kratzt sich verwirrt am Kopf. Deine Anfrage war leider fehlerhaft oder für uns völlig unverständlich. Da passt wohl irgendetwas nicht zusammen!"
+                "Unser kleines Monster hat extra die Lesebrille aufgesetzt, deinen Zettel dreimal gedreht und sich ratlos am Kopf gekratzt – doch aus diesem Knoten aus schiefen Klammern und Zeichensalat wird hier wirklich niemand schlau!"
             ],
-            "btn": "Versuch es nochmal",
+            "btn": "Zettel glätten & zurück",
             "info_link": "Was bedeutet 400?",
-            "modal_title": "Was bedeutet \"400 Bad Request\"?",
-            "modal_html": "<p>Ein 400-Fehler bedeutet, dass der Server deine Anfrage nicht verarbeiten konnte. Das kann verschiedene Gründe haben:</p><ul><li>Die Anfrage enthielt Syntaxfehler.</li><li>Die Anfrage war zu groß oder enthielt ungültige Daten.</li><li>Der Server konnte die Anfrage nicht verstehen.</li></ul><p><strong>Was kannst du tun?</strong><br>Überprüfe die URL auf Tippfehler, lösche eventuell fehlerhafte Cookies oder versuche es später nochmal. Wenn du denkst, dass alles korrekt ist, könnte es auch ein Problem auf unserer Seite sein - in diesem Fall entschuldigen wir uns und arbeiten daran, es zu beheben!</p>"
+            "modal_title": "Was bedeutet „400 Bad Request“?",
+            "modal_html": "<p>Ein 400-Fehler bedeutet, dass der Server deine Anfrage formal nicht verarbeiten konnte, weil etwas am Format oder Aufbau nicht stimmt:</p><ul><li>Die URL oder Anfrage enthält Syntaxfehler oder ungültige Sonderzeichen.</li><li>Gesendete Parameter, Formulardaten oder ein JSON-Paket sind beschädigt.</li><li>Fehlerhafte oder veraltete Cookies verwirren den Server beim Einlesen.</li></ul><p><strong>Was kannst du tun?</strong><br>Überprüfe die Adresse auf Tippfehler, lösche bei Bedarf die Cookies dieser Website oder versuche es erneut. Entwickelst du gerade eine API-Anfrage, lohnt sich ein Blick auf Header, Parameter und JSON-Syntax.</p>"
         },
         "401": {
             "title": "Halt, wer da? 401 - Unauthorized",
-            "h2": "Halt, wer da?",
+            "h2": "Halt, wer klopft denn da?",
             "text": [
-                "Unser kleines Monster blinzelt verwirrt, denn es kennt dich noch nicht! Um hier vorbeizukommen, benötigst du den richtigen Login-Schlüssel."
+                "Unser kleines Nachtwächter-Monster hebt neugierig seine Laterne vor die verschlossene Tür und klimpert mit dem goldenen Login-Schlüssel. Ohne Anmeldung kennt es dich leider noch nicht!"
             ],
             "btn": "Zur Anmeldeseite",
             "info_link": "Was bedeutet 401?",
-            "modal_title": "Was bedeutet \"401 Unauthorized\"?",
-            "modal_html": "<p>Ein 401-Fehler bedeutet simpel ausgedrückt: <strong>Du bist nicht angemeldet.</strong> Der Server weiß nicht, mit wem er es zu tun hat, und blockiert deshalb den Zugriff auf geschützte Ressourcen.</p><ul><li><strong>Im Gegensatz zu 403:</strong> Bei einem 403-Fehler (Forbidden) weiß der Server genau, wer du bist (du bist eingeloggt), aber du hast nicht die nötigen Rechte (z.B. keine Administrator-Rolle).</li><li>Bei einem 401-Fehler fehlen schlichtweg deine Zugangsdaten.</li></ul><p><strong>Was kannst du tun?</strong><br>Du musst dich lediglich mit deinem Benutzernamen und Passwort an der Website anmelden. Falls du bereits eingeloggt warst, ist eventuell deine Sitzung (Session) abgelaufen und du musst dich erneut anmelden.</p>"
+            "modal_title": "Was bedeutet „401 Unauthorized“?",
+            "modal_html": "<p>Ein 401-Fehler bedeutet trotz des etwas irreführenden englischen Namens ganz simpel: <strong>Du bist nicht angemeldet</strong> (oder deine Zugangsdaten sind ungültig). Der Server weiß noch nicht, wer vor der Tür steht.</p><ul><li><strong>Im Gegensatz zu 403:</strong> Bei 403 (Forbidden) kennt der Server deine Identität meistens schon, lässt dich aber mangels Rechten trotzdem nicht hinein.</li><li>Bei 401 fehlen schlichtweg ein gültiger Login, ein API-Token oder eine aktive Sitzung (<code>WWW-Authenticate</code>).</li></ul><p><strong>Was kannst du tun?</strong><br>Melde dich mit deinen Zugangsdaten an. Falls du bereits eingeloggt warst, ist vermutlich deine Sitzung abgelaufen und eine kurze Neuanmeldung öffnet die Tür wieder.</p>"
         },
         "402": {
             "title": "Zahlung erforderlich! 402 - Payment Required",
@@ -68,25 +68,25 @@
         },
         "403": {
             "title": "Halt! 403 - Zugriff verweigert",
-            "h2": "Halt! Zutritt verboten",
+            "h2": "Halt! Streng geheim!",
             "text": [
-                "Unser kleines Wächter-Monster nimmt seinen Job sehr ernst. Du hast leider nicht den passenden Schlüssel, um diesen Bereich zu betreten."
+                "Unser kleines Wächter-Monster hat Ritterhelm und Wappenschild angelegt und bewacht die Tresortür mit eisernem Blick. Selbst das freundlichste Lächeln öffnet dieses Sperrgebiet heute leider nicht!"
             ],
             "btn": "Zurück in sicheres Gebiet",
             "info_link": "Warum bin ich ausgesperrt?",
-            "modal_title": "Was bedeutet \"403 Forbidden\"?",
-            "modal_html": "<p>Ein 403-Fehler bedeutet, dass der Server deine Anfrage zwar verstanden hat, dir aber den Zugriff verweigert. Das kann verschiedene Gründe haben:</p><ul><li>Du bist <strong>nicht angemeldet</strong> oder verwendest das falsche Konto.</li><li>Dir fehlen die nötigen <strong>Berechtigungen</strong> (z.B. Admin-Rechte) für diese spezifische Seite.</li><li>Deine IP-Adresse wurde aus Sicherheitsgründen blockiert.</li></ul><p><strong>Was kannst du tun?</strong><br>Überprüfe zunächst, ob du korrekt eingeloggt bist. Wenn du dir sicher bist, dass du eigentlich Zugriff haben solltest, wende dich am besten direkt an den Administrator der Website.</p>"
+            "modal_title": "Was bedeutet „403 Forbidden“?",
+            "modal_html": "<p>Ein 403-Fehler bedeutet, dass der Server deine Anfrage verstanden hat, dir den Zutritt aber ausdrücklich verweigert – ganz gleich, wie oft du klopfst:</p><ul><li>Dir fehlen die nötigen <strong>Berechtigungen</strong> (z. B. Administrator-Rechte) für genau diesen Bereich.</li><li>Der Zugriff auf ein geschütztes Verzeichnis ist serverseitig grundsätzlich gesperrt.</li><li>Eine Sicherheitsregel oder Firewall blockiert den Zugriff für dein Konto oder deine IP-Adresse.</li></ul><p><strong>Was kannst du tun?</strong><br>Prüfe, ob du mit dem richtigen Konto angemeldet bist. Falls du eigentlich Zugriff auf diesen Bereich haben müsstest, kann dir nur die Administration der Website die nötigen Rechte freischalten.</p>"
         },
         "404": {
             "title": "Oje! 404 - Seite nicht gefunden",
-            "h2": "Oje! Verirrt?",
+            "h2": "Oje! Spurlos verschwunden?",
             "text": [
-                "Unser kleines Such-Monster hat überall gesucht, aber diese Seite scheint einfach unauffindbar zu sein. Vielleicht hat sie sich versteckt?"
+                "Unser kleines Detektiv-Monster hat die Karomütze aufgesetzt, die große Lupe gezückt und jede Fußspur verfolgt – doch wo eigentlich deine Seite sein sollte, bleibt nur ein gestricheltes Nichts!"
             ],
             "btn": "Bring mich nach Hause",
-            "info_link": "Wo ist die Seite?",
-            "modal_title": "Was bedeutet \"404 Not Found\"?",
-            "modal_html": "<p>Ein 404-Fehler bedeutet, dass der Server deine Anfrage verstanden hat, aber die angeforderte Seite nicht gefunden werden konnte. Das kann verschiedene Gründe haben:</p><ul><li>Die URL wurde falsch eingegeben.</li><li>Die Seite wurde gelöscht oder verschoben.</li><li>Der Link zu dieser Seite ist veraltet.</li></ul><p><strong>Was kannst du tun?</strong><br>Überprüfe die URL auf Tippfehler, gehe zurück zur Startseite oder nutze die Navigation, um die gesuchte Information zu finden. Wenn du denkst, dass dies ein Fehler ist, kontaktiere bitte den Support.</p>"
+            "info_link": "Wo steckt die Seite?",
+            "modal_title": "Was bedeutet „404 Not Found“?",
+            "modal_html": "<p>Ein 404-Fehler bedeutet, dass der Server zwar erreichbar ist und deine Anfrage verstanden hat, unter dieser Adresse aber keine Ressource finden konnte:</p><ul><li>In die URL hat sich ein kleiner Tippfehler eingeschlichen.</li><li>Die Seite wurde verschoben oder gelöscht, ohne eine Weiterleitung einzurichten.</li><li>Ein gespeichertes Lesezeichen oder ein externer Link zeigt noch auf einen alten Ort.</li></ul><p><strong>Was kannst du tun?</strong><br>Prüfe die Schreibweise der Adresse in der Browserzeile oder kehre über die Startseite zurück zur Navigation. Wenn ein offizieller Link auf der Website hierher führte, freut sich der Betreiber über einen kurzen Hinweis.</p>"
         },
         "405": {
             "title": "Falscher Weg! 405 - Method Not Allowed",
@@ -235,12 +235,12 @@
             "title": "Abwarten und Tee trinken! 418 - I'm a Teapot",
             "h2": "I'm a Teapot!",
             "text": [
-                "Du wolltest eigentlich Kaffee kochen, aber unser kleines Monster ist heute eine Teekanne! Lehn dich zurück, entspann dich und genieße eine herrliche, virtuelle Tasse Earl Grey."
+                "Du wolltest eigentlich Kaffee kochen, aber unser kleines Monster trägt heute stolz sein Kännchen-Hütchen und lädt zur gemütlichen Teestunde ein! Schnapp dir einen Keks und genieße eine duftende Tasse Earl Grey."
             ],
-            "btn": "Teezeit beenden",
+            "btn": "Teestunde beenden",
             "info_link": "Wann gibt es wieder Kaffee?",
-            "modal_title": "Was bedeutet \"418 I'm a Teapot\"?",
-            "modal_html": "<p>Dieser Fehlercode ist eigentlich ein historischer Internet-Scherz! Er stammt aus einem offiziellen Aprilscherz der Internet Engineering Task Force (IETF) aus dem Jahr 1998, der ein Protokoll zur Steuerung von Kaffeemaschinen definierte.</p><ul><li>Du versuchst offensichtlich, Kaffee mit einer Teekanne zu kochen.</li><li>Der Entwickler dieser Website hat einen Sinn für Humor und diesen Code als kleines \"Easter Egg\" versteckt.</li></ul><p><strong>Was kannst du tun?</strong><br>Technisch gesehen gibt es hier nichts zu reparieren! Mach dir einen leckeren Tee, lehn dich zurück und klicke auf den Button, um zur normalen Startseite zurückzukehren.</p>"
+            "modal_title": "Was bedeutet „418 I'm a Teapot“?",
+            "modal_html": "<p>Dieser charmante Statuscode ist ein berühmter Klassiker der Internetgeschichte! Er stammt aus dem offiziellen Aprilscherz-Standard <code>RFC 2324</code> der IETF aus dem Jahr 1998 – dem <em>Hyper Text Coffee Pot Control Protocol</em>.</p><ul><li>Das Protokoll legt fest, dass eine Teekanne höflich mit <code>418</code> ablehnen soll, wenn man versucht, Kaffee mit ihr aufzubrühen.</li><li>Weil Entwicklerinnen und Entwickler weltweit diesen Scherz so sehr ins Herz geschlossen haben, wurde die <code>418</code> später offiziell im HTTP-Standard reserviert.</li></ul><p><strong>Was kannst du tun?</strong><br>Hier ist gar nichts kaputt! Gönn dir eine Tasse Lieblingstee, nimm dir einen Keks von der Untertasse und kehre entspannt zur Galerie zurück.</p>"
         },
         "421": {
             "title": "Richtiger Brief, falsche Haustür! 421 - Misdirected Request",
@@ -344,14 +344,14 @@
         },
         "451": {
             "title": "Gesperrt! 451 - Aus rechtlichen Gründen nicht verfügbar",
-            "h2": "Aus rechtlichen Gründen gesperrt",
+            "h2": "Im Namen des Gesetzes gesperrt!",
             "text": [
-                "Unser kleines Monster hat eine offizielle Anordnung erhalten und nimmt die Gesetzeslage sehr ernst. Dieser Inhalt musste leider blockiert werden."
+                "Unser kleines Richter-Monster hat die flauschige Perücke aufgesetzt, den Hammer aufs Klangholz geklopft und ein dickes Paragrafen-Siegel auf die Akte gedrückt. Aus rechtlichen Gründen bleibt dieser Inhalt leider unter Verschluss!"
             ],
             "btn": "Zurück in die Legalität",
             "info_link": "Warum ist dieser Inhalt gesperrt?",
-            "modal_title": "Was bedeutet \"451 Unavailable for Legal Reasons\"?",
-            "modal_html": "<p>Dieser Code gibt an, dass der Server die angeforderte Seite aus rechtlichen Gründen blockieren musste. Die Zahl 451 ist übrigens eine kluge Anspielung auf den dystopischen Roman \"Fahrenheit 451\", in dem es um Zensur geht.</p><ul><li>Ein richterlicher Beschluss oder eine behördliche Anordnung blockiert diese spezifische Seite.</li><li>Es liegt ein Verstoß gegen das Urheberrecht oder andere rechtliche Bestimmungen vor.</li><li>Bestimmte Inhalte sind in deiner aktuellen Region gesetzlich nicht zulässig.</li></ul><p><strong>Was kannst du tun?</strong><br>Leider hast du als Nutzer hier keine direkte Möglichkeit, das Problem zu lösen. Du kannst lediglich später wiederkommen, um zu sehen, ob die rechtliche Sperre eventuell aufgehoben wurde.</p>"
+            "modal_title": "Was bedeutet „451 Unavailable For Legal Reasons“?",
+            "modal_html": "<p>Dieser Statuscode zeigt an, dass der Server eine Ressource aus rechtlichen Gründen nicht ausliefern darf. Die Zahl <code>451</code> ist eine bewusste Hommage an Ray Bradburys Roman <em>Fahrenheit 451</em> über Bücherzensur.</p><ul><li>Ein Gerichtsbeschluss oder eine behördliche Anordnung untersagt den Abruf dieser Seite.</li><li>Inhalte wurden wegen Urheberrechtsansprüchen, Datenschutzvorgaben oder Jugendschutz gesperrt.</li><li>Ein Dienst ist aufgrund gesetzlicher Vorgaben in bestimmten Ländern nicht freigegeben (Geoblocking).</li></ul><p><strong>Was kannst du tun?</strong><br>Als Besucherin oder Besucher kannst du diese Sperre technisch nicht beheben. Anders als bei einem allgemeinen 403-Fehler macht der Server mit 451 transparent, dass eine rechtliche Vorgabe der Grund ist.</p>"
         },
         "500": {
             "title": "Oopsy! 500 - Server-Schluckauf",

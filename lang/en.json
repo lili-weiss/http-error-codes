@@ -23,37 +23,37 @@
         },
         "notfound": {
             "title": "Oh no! 404 - Page Not Found",
-            "h2": "Oh no! Lost?",
+            "h2": "Oh no! Vanished without a trace?",
             "text": [
-                "Our little search monster has looked everywhere, but this page simply cannot be found. Maybe it's hiding?",
+                "Our little detective monster has put on its checkered cap, polished its magnifying glass and followed every footprint – yet where your page should be, there's nothing left but a dotted outline!",
                 "Our little monster hasn't created a page for this status code (yet), which is why you're seeing this one."
             ],
             "btn": "Take me home",
             "info_link": "How can I add this status code?",
-            "modal_title": "What does \"404 Not Found\" mean?",
-            "modal_html": "<p>A 404 error means the server understood your request but couldn't find the page you asked for. This can happen for several reasons:</p><ul><li>The URL was typed incorrectly.</li><li>The page was deleted or moved.</li><li>The link to this page is outdated.</li></ul><p>Here, this page means we really haven't created an error page for the status code you were looking for yet.</p><p><strong>What can you do?</strong><br>You can help us create this page! Send us an email with the status code (and maybe even an idea for the monster) to <a target=\"_blank\" href=\"mailto:errors@liliweiss.dev\">errors@liliweiss.dev</a>.</p>"
+            "modal_title": "What does “404 Not Found” mean?",
+            "modal_html": "<p>A 404 error means the server understood your request, but couldn't find the page you asked for. This can happen for several reasons:</p><ul><li>The URL was typed incorrectly.</li><li>The page was deleted or moved.</li><li>The link to this page is outdated.</li></ul><p>Here, this page means we really haven't created a dedicated page for the status code you were looking for yet.</p><p><strong>What can you do?</strong><br>You can help us create this page! Send us an email with the status code (and maybe even an idea for the monster) to <a target=\"_blank\" href=\"mailto:errors@liliweiss.dev\">errors@liliweiss.dev</a>.</p>"
         },
         "400": {
-            "title": "Whoops! 400 - Bad Request",
-            "h2": "Huh? What was that?",
+            "title": "Gibberish! 400 - Bad Request",
+            "h2": "Wait … what does that say?!",
             "text": [
-                "Our little monster is scratching its head in confusion. Unfortunately, your request was faulty or completely incomprehensible to us. Something doesn't quite add up!"
+                "Our little monster even put on its reading glasses, turned your note upside down three times and scratched its head – yet nobody here can make head or tail of this tangle of crooked brackets and scrambled characters!"
             ],
-            "btn": "Try again",
+            "btn": "Smooth out & go back",
             "info_link": "What does 400 mean?",
-            "modal_title": "What does \"400 Bad Request\" mean?",
-            "modal_html": "<p>A 400 error means the server couldn't process your request. This can happen for several reasons:</p><ul><li>The request contained syntax errors.</li><li>The request was too large or contained invalid data.</li><li>The server couldn't understand the request.</li></ul><p><strong>What can you do?</strong><br>Check the URL for typos, delete any faulty cookies, or try again later. If you're sure everything is correct, it might also be a problem on our end - in that case we apologize and are working on fixing it!</p>"
+            "modal_title": "What does “400 Bad Request” mean?",
+            "modal_html": "<p>A 400 error means the server couldn't parse or understand your request because something about its structure or syntax is malformed:</p><ul><li>The URL or request contains syntax errors or invalid characters.</li><li>Submitted parameters, form fields or JSON data are corrupted.</li><li>Stale or malformed cookies confuse the server while reading the request.</li></ul><p><strong>What can you do?</strong><br>Check the address for typos, clear cookies for this site if needed, or try again. If you're building an API request, double-check your headers, query parameters and JSON syntax.</p>"
         },
         "401": {
             "title": "Halt, who goes there? 401 - Unauthorized",
-            "h2": "Halt, who goes there?",
+            "h2": "Halt, who's knocking?",
             "text": [
-                "Our little monster blinks in confusion, because it doesn't know you yet! To get past here, you need the right login key."
+                "Our little night-watch monster curiously holds its lantern up to the locked door and jingles the golden login key. Without signing in first, you're still a complete mystery guest!"
             ],
             "btn": "To the login page",
             "info_link": "What does 401 mean?",
-            "modal_title": "What does \"401 Unauthorized\" mean?",
-            "modal_html": "<p>Put simply, a 401 error means: <strong>You are not logged in.</strong> The server doesn't know who it's dealing with and therefore blocks access to protected resources.</p><ul><li><strong>Unlike 403:</strong> With a 403 error (Forbidden), the server knows exactly who you are (you're logged in), but you don't have the necessary rights (e.g. no administrator role).</li><li>With a 401 error, your credentials are simply missing.</li></ul><p><strong>What can you do?</strong><br>You just need to sign in to the website with your username and password. If you were already logged in, your session may have expired and you need to sign in again.</p>"
+            "modal_title": "What does “401 Unauthorized” mean?",
+            "modal_html": "<p>Despite its slightly misleading name, a 401 error simply means: <strong>You are not authenticated</strong> (or your credentials are invalid). The server doesn't know who is knocking at the door yet.</p><ul><li><strong>Unlike 403:</strong> With a 403 error (Forbidden), the server usually already knows who you are, but still refuses entry because you lack permission.</li><li>With 401, a valid login, session or API token is missing (indicated via <code>WWW-Authenticate</code>).</li></ul><p><strong>What can you do?</strong><br>Sign in with your account credentials. If you were already logged in, your session has likely expired and signing in again will unlock the door.</p>"
         },
         "402": {
             "title": "Payment required! 402 - Payment Required",
@@ -68,25 +68,25 @@
         },
         "403": {
             "title": "Stop! 403 - Access Denied",
-            "h2": "Stop! No entry",
+            "h2": "Halt! Strictly off-limits!",
             "text": [
-                "Our little guard monster takes its job very seriously. Unfortunately, you don't have the right key to enter this area."
+                "Our little guard monster has put on its knight's helmet, raised its shield and is guarding the vault door with an iron gaze. Even your friendliest smile won't open this restricted area today!"
             ],
             "btn": "Back to safe territory",
             "info_link": "Why am I locked out?",
-            "modal_title": "What does \"403 Forbidden\" mean?",
-            "modal_html": "<p>A 403 error means the server understood your request but refuses to grant you access. This can happen for several reasons:</p><ul><li>You are <strong>not logged in</strong> or are using the wrong account.</li><li>You lack the necessary <strong>permissions</strong> (e.g. admin rights) for this specific page.</li><li>Your IP address was blocked for security reasons.</li></ul><p><strong>What can you do?</strong><br>First check whether you're logged in correctly. If you're sure you should have access, it's best to contact the website's administrator directly.</p>"
+            "modal_title": "What does “403 Forbidden” mean?",
+            "modal_html": "<p>A 403 error means the server understood your request, but explicitly refuses to grant access – no matter how politely you knock:</p><ul><li>Your account lacks the required <strong>permissions</strong> (such as administrator rights) for this area.</li><li>Browsing a private directory or protected resource is disabled on the server.</li><li>A security rule or firewall blocks access for your account or IP address.</li></ul><p><strong>What can you do?</strong><br>Make sure you're signed in with the right account. If you believe you should have access to this area, only the website's administrator can grant the necessary permissions.</p>"
         },
         "404": {
             "title": "Oh no! 404 - Page Not Found",
-            "h2": "Oh no! Lost?",
+            "h2": "Oh no! Vanished without a trace?",
             "text": [
-                "Our little search monster has looked everywhere, but this page simply cannot be found. Maybe it's hiding?"
+                "Our little detective monster has put on its checkered cap, polished its magnifying glass and followed every footprint – yet where your page should be, there's nothing left but a dotted outline!"
             ],
             "btn": "Take me home",
             "info_link": "Where is the page?",
-            "modal_title": "What does \"404 Not Found\" mean?",
-            "modal_html": "<p>A 404 error means the server understood your request but couldn't find the page you asked for. This can happen for several reasons:</p><ul><li>The URL was typed incorrectly.</li><li>The page was deleted or moved.</li><li>The link to this page is outdated.</li></ul><p><strong>What can you do?</strong><br>Check the URL for typos, go back to the home page, or use the navigation to find the information you're looking for. If you think this is a mistake, please contact support.</p>"
+            "modal_title": "What does “404 Not Found” mean?",
+            "modal_html": "<p>A 404 error means the server is reachable and understood your request, but couldn't find anything at this address:</p><ul><li>A small typo slipped into the URL.</li><li>The page was moved or deleted without setting up a redirect.</li><li>A saved bookmark or external link still points to an old location.</li></ul><p><strong>What can you do?</strong><br>Check the spelling in your address bar, or head back to the home page to navigate from there. If a link on the site itself brought you here, letting the operator know is always helpful.</p>"
         },
         "405": {
             "title": "Wrong way! 405 - Method Not Allowed",
@@ -235,12 +235,12 @@
             "title": "Time for tea! 418 - I'm a Teapot",
             "h2": "I'm a Teapot!",
             "text": [
-                "You actually wanted to brew coffee, but our little monster is a teapot today! Sit back, relax, and enjoy a delightful virtual cup of Earl Grey."
+                "You actually wanted to brew coffee, but today our little monster is proudly wearing its teapot-lid hat and hosting a cozy tea party! Grab a biscuit, sit back and enjoy a fragrant cup of Earl Grey."
             ],
             "btn": "End tea time",
             "info_link": "When will there be coffee again?",
-            "modal_title": "What does \"418 I'm a Teapot\" mean?",
-            "modal_html": "<p>This error code is actually a historic internet joke! It comes from an official April Fools' prank by the Internet Engineering Task Force (IETF) in 1998, which defined a protocol for controlling coffee machines.</p><ul><li>You are obviously trying to brew coffee with a teapot.</li><li>The developer of this website has a sense of humor and hid this code as a little \"Easter egg\".</li></ul><p><strong>What can you do?</strong><br>Technically, there's nothing to fix here! Make yourself a nice cup of tea, sit back, and click the button to return to the regular home page.</p>"
+            "modal_title": "What does “418 I'm a Teapot” mean?",
+            "modal_html": "<p>This charming status code is a beloved classic of internet history! It originated in the IETF's official 1998 April Fools' standard <code>RFC 2324</code> – the <em>Hyper Text Coffee Pot Control Protocol</em>.</p><ul><li>The protocol states that a teapot must politely refuse with <code>418</code> whenever someone asks it to brew coffee.</li><li>Developers around the world grew so fond of this Easter egg that <code>418</code> was later officially reserved in the HTTP specification.</li></ul><p><strong>What can you do?</strong><br>Nothing is broken here at all! Pour yourself a cup of your favorite tea, help yourself to the biscuit on the saucer and head happily back to the gallery.</p>"
         },
         "421": {
             "title": "Right letter, wrong doorstep! 421 - Misdirected Request",
@@ -344,14 +344,14 @@
         },
         "451": {
             "title": "Blocked! 451 - Unavailable For Legal Reasons",
-            "h2": "Blocked for legal reasons",
+            "h2": "Blocked by order of the court!",
             "text": [
-                "Our little monster has received an official order and takes the law very seriously. Unfortunately, this content had to be blocked."
+                "Our little judge monster has put on its fluffy wig, banged the gavel on its sound block and pressed a big official wax seal onto this file. For legal reasons, this content unfortunately has to stay under wraps!"
             ],
             "btn": "Back to legality",
             "info_link": "Why is this content blocked?",
-            "modal_title": "What does \"451 Unavailable for Legal Reasons\" mean?",
-            "modal_html": "<p>This code indicates that the server had to block the requested page for legal reasons. Incidentally, the number 451 is a clever nod to the dystopian novel \"Fahrenheit 451\", which is about censorship.</p><ul><li>A court order or an official government directive is blocking this specific page.</li><li>There is a copyright infringement or a violation of other legal provisions.</li><li>Certain content is not legally permitted in your current region.</li></ul><p><strong>What can you do?</strong><br>Unfortunately, as a user you have no direct way to solve the problem. You can only come back later to see whether the legal block has been lifted.</p>"
+            "modal_title": "What does “451 Unavailable For Legal Reasons” mean?",
+            "modal_html": "<p>This status code indicates that the server is legally prevented from serving the requested resource. The number <code>451</code> is a deliberate tribute to Ray Bradbury's novel <em>Fahrenheit 451</em> about censorship.</p><ul><li>A court order or government directive prohibits access to this specific page.</li><li>Content was taken down due to copyright claims, privacy regulations or youth protection laws.</li><li>A service is restricted in your region to comply with local legislation (geo-blocking).</li></ul><p><strong>What can you do?</strong><br>As a visitor, there's no technical fix on your side. Unlike a generic 403 error, 451 makes it transparent that a legal requirement is the reason for the block.</p>"
         },
         "500": {
             "title": "Oopsy! 500 - Server Hiccup",
