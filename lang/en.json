@@ -376,26 +376,26 @@
             "modal_html": "<p>A 501 error means the server doesn't support the functionality required to fulfill your request at all - it simply hasn't been implemented (yet).</p><ul><li><strong>Unlike 405:</strong> With 405, the server knows the HTTP method but just doesn't allow it for this page. With 501, it can't handle the method at all.</li><li>A very exotic or brand-new HTTP method was used.</li><li>The server runs very old or minimal software that doesn't know the feature - or the feature is still under development.</li></ul><p><strong>What can you do?</strong><br>As a visitor there's unfortunately little you can do here. Try again later or let the website operator know - maybe the feature will be finished soon.</p>"
         },
         "502": {
-            "title": "Oh no! 502 - Bad Gateway",
-            "h2": "Connection interrupted!",
+            "title": "Loose connection! 502 - Bad Gateway",
+            "h2": "Sparks at the switchboard!",
             "text": [
-                "Our little monster is desperately trying to plug the cables together, but the server in the background simply isn't responding properly."
+                "Our little operator monster has put on its headset and is pulling on both cable ends with all its might - yet between the gateway and the upstream server, nothing is flying across right now except sparks!"
             ],
-            "btn": "Reconnect",
-            "info_link": "What does this error mean?",
-            "modal_title": "What does \"502 Bad Gateway\" mean?",
-            "modal_html": "<p>A 502 error occurs when a server on the internet acts as a \"doorman\" or middleman (a proxy or gateway) and tries to fetch the necessary data from another server in the background.</p><ul><li>The background server (upstream) is currently restarting or receiving an update.</li><li>The connection between the two servers is blocked.</li><li>The background server's response was faulty.</li></ul><p><strong>What can you do?</strong><br>Often this is just a very brief, temporary problem during maintenance. Simply reload the page after a minute or two.</p>"
+            "btn": "Try reconnecting",
+            "info_link": "What does 502 mean?",
+            "modal_title": "What does “502 Bad Gateway” mean?",
+            "modal_html": "<p>A 502 error occurs when an intermediary server (gateway or reverse proxy) is reachable, but receives an invalid or broken response from the upstream server behind it:</p><ul><li>The upstream server is currently restarting or deploying an update.</li><li>A backend service crashed or returned malformed data.</li><li>A firewall or network hiccup is disrupting communication between the two servers.</li></ul><p><strong>What can you do?</strong><br>This is often just a brief hiccup during a deployment or restart. Give it a minute or two and then reload the page.</p>"
         },
         "503": {
             "title": "Maintenance! 503 - Service Unavailable",
-            "h2": "Back in a moment!",
+            "h2": "Under maintenance - back shortly!",
             "text": [
-                "Our server monster has put on its hard hat and is working diligently behind the scenes. We're currently carrying out important maintenance and will be back shortly."
+                "Our hardworking builder monster has put on its hard hat, set up the barrier, toolbox and traffic cone, and is already busy turning the wrench. We're tightening a few bolts behind the scenes and will be right back!"
             ],
             "btn": "Reload page",
-            "info_link": "Why is the page unavailable?",
-            "modal_title": "What does \"503 Service Unavailable\" mean?",
-            "modal_html": "<p>This status code is basically the internet's \"Closed for renovation\" sign. The server is working fine in principle, but is currently simply unable to handle new requests.</p><ul><li>The website is undergoing scheduled maintenance or important updates are being installed.</li><li>The server is completely overloaded by unexpectedly many visitors and needs a short break.</li></ul><p><strong>What can you do?</strong><br>The best solution here is patience. Simply try reloading the page via our button in a few minutes. As soon as the maintenance is finished or the rush dies down, the page will be back.</p>"
+            "info_link": "Why is work underway here?",
+            "modal_title": "What does “503 Service Unavailable” mean?",
+            "modal_html": "<p>This status code is the internet's official “Closed briefly for maintenance” sign. The server itself is fine in principle, but is temporarily unable to handle requests:</p><ul><li>Scheduled maintenance or software updates are currently running behind the scenes.</li><li>The server is temporarily pausing new requests to protect itself during a traffic spike.</li></ul><p><strong>What can you do?</strong><br>A little patience is the best remedy here - technically, the server may even include a <code>Retry-After</code> header suggesting when to check back. Simply reload the page in a few minutes.</p>"
         },
         "504": {
             "title": "Time's up! 504 - Gateway Timeout",
