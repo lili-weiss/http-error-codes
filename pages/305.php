@@ -1,5 +1,5 @@
 <?php
-// 305 – Use Proxy. This gallery page explains the status; it does not send it.
+// 305 - Use Proxy. This gallery page explains the status; it does not send it.
 return [
     'code' => '305',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

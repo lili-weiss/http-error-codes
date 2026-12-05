@@ -1,5 +1,5 @@
 <?php
-// 104 – Upload Resumption Supported. This gallery page explains the status; it does not send it.
+// 104 - Upload Resumption Supported. This gallery page explains the status; it does not send it.
 return [
     'code' => '104',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

@@ -1,5 +1,5 @@
 <?php
-// 205 – Reset Content. This gallery page explains the status; it does not send it.
+// 205 - Reset Content. This gallery page explains the status; it does not send it.
 return [
     'code' => '205',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

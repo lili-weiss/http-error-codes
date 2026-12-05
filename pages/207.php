@@ -1,5 +1,5 @@
 <?php
-// 207 – Multi-Status. This gallery page explains the status; it does not send it.
+// 207 - Multi-Status. This gallery page explains the status; it does not send it.
 return [
     'code' => '207',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

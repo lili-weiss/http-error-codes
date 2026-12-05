@@ -1,5 +1,5 @@
 <?php
-// 204 – No Content. This gallery page explains the status; it does not send it.
+// 204 - No Content. This gallery page explains the status; it does not send it.
 return [
     'code' => '204',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

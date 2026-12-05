@@ -1,5 +1,5 @@
 <?php
-// 400 – Bad Request: verwirrtes Monster mit schiefer Lesebrille, Kauderwelsch-Zettel und Papierknäueln.
+// 400 - Bad Request: verwirrtes Monster mit schiefer Lesebrille, Kauderwelsch-Zettel und Papierknäueln.
 return [
     'code' => '400',
     'og'   => '400',

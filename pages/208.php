@@ -1,5 +1,5 @@
 <?php
-// 208 – Already Reported. This gallery page explains the status; it does not send it.
+// 208 - Already Reported. This gallery page explains the status; it does not send it.
 return [
     'code' => '208',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

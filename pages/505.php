@@ -1,5 +1,5 @@
 <?php
-// 505 – HTTP Version Not Supported: Monster versteht den HTTP-Dialekt im Funkgerät nicht.
+// 505 - HTTP Version Not Supported: Monster versteht den HTTP-Dialekt im Funkgerät nicht.
 return [
     'code' => '505',
     'stylesheets' => ['/assets/error-scenes.css'],

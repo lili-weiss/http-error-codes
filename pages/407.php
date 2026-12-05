@@ -1,5 +1,5 @@
 <?php
-// 407 – Proxy Authentication Required: Monster kontrolliert den Ausweis an der Proxy-Schranke.
+// 407 - Proxy Authentication Required: Monster kontrolliert den Ausweis an der Proxy-Schranke.
 return [
     'code' => '407',
     'stylesheets' => ['/assets/error-scenes.css'],

@@ -1,5 +1,5 @@
 <?php
-// 102 – Processing. This gallery page explains the status; it does not send it.
+// 102 - Processing. This gallery page explains the status; it does not send it.
 return [
     'code' => '102',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

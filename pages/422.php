@@ -1,5 +1,5 @@
 <?php
-// 422 – Unprocessable Content: Monster hämmert eckigen Klotz in rundes Loch.
+// 422 - Unprocessable Content: Monster hämmert eckigen Klotz in rundes Loch.
 return [
     'code' => '422',
     'og'   => '422',

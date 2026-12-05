@@ -1,5 +1,5 @@
 <?php
-// 409 – Conflict: zwei kleine Monster zerren an demselben Dokument (Tauziehen).
+// 409 - Conflict: zwei kleine Monster zerren an demselben Dokument (Tauziehen).
 return [
     'code' => '409',
     'og'   => '409',

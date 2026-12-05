@@ -1,5 +1,5 @@
 <?php
-// 506 – Variant Also Negotiates: Monster serviert eine Speisekarte, die wieder eine Speisekarte anbietet.
+// 506 - Variant Also Negotiates: Monster serviert eine Speisekarte, die wieder eine Speisekarte anbietet.
 return [
     'code' => '506',
     'stylesheets' => ['/assets/error-scenes.css'],

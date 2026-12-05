@@ -1,5 +1,5 @@
 <?php
-// 416 – Range Not Satisfiable: Monster sucht ein Kuchenstück hinter dem Ende des Kuchens.
+// 416 - Range Not Satisfiable: Monster sucht ein Kuchenstück hinter dem Ende des Kuchens.
 return [
     'code' => '416',
     'stylesheets' => ['/assets/error-scenes.css'],
@@ -26,7 +26,7 @@ CSS,
                     <div class="hand hand-right"></div>
                     <div class="question">?</div><div class="prop cake-fork"></div>
                 <div class="prop cake-tray"></div>
-                <div class="prop range-cake label">0 – 99</div>
+                <div class="prop range-cake label">0 - 99</div>
                 <div class="prop missing-slice label">200?</div>
                 </div>
                 <div class="shadow"></div>

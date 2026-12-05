@@ -1,5 +1,5 @@
 <?php
-// 411 – Length Required: Monster vermisst ein Paket ohne Längenangabe.
+// 411 - Length Required: Monster vermisst ein Paket ohne Längenangabe.
 return [
     'code' => '411',
     'stylesheets' => ['/assets/error-scenes.css'],

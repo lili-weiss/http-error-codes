@@ -1,5 +1,5 @@
 <?php
-// 421 – Misdirected Request: Monster mit Brief steht vor widersprüchlichen Wegweisern.
+// 421 - Misdirected Request: Monster mit Brief steht vor widersprüchlichen Wegweisern.
 return [
     'code' => '421',
     'stylesheets' => ['/assets/error-scenes.css'],

@@ -1,5 +1,5 @@
 <?php
-// 405 – Method Not Allowed: Türsteher-Monster mit verschränkten Armen hinter rotem Absperrseil.
+// 405 - Method Not Allowed: Türsteher-Monster mit verschränkten Armen hinter rotem Absperrseil.
 return [
     'code' => '405',
     'og'   => '405',

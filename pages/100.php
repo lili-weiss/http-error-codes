@@ -1,5 +1,5 @@
 <?php
-// 100 – Continue. This gallery page explains the status; it does not send it.
+// 100 - Continue. This gallery page explains the status; it does not send it.
 return [
     'code' => '100',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

@@ -1,5 +1,5 @@
 <?php
-// 511 – Network Authentication Required: Monster hat WLAN-Empfang, aber noch keinen Zugangspass fürs Netzwerk.
+// 511 - Network Authentication Required: Monster hat WLAN-Empfang, aber noch keinen Zugangspass fürs Netzwerk.
 return [
     'code' => '511',
     'stylesheets' => ['/assets/error-scenes.css'],

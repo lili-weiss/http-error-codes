@@ -1,5 +1,5 @@
 <?php
-// 401 – Unauthorized: Nachtwächter-Monster mit leuchtender Laterne und goldenem Schlüssel vor verschlossener Login-Tür.
+// 401 - Unauthorized: Nachtwächter-Monster mit leuchtender Laterne und goldenem Schlüssel vor verschlossener Login-Tür.
 return [
     'code' => '401',
     'og'   => '401',

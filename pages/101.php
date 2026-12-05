@@ -1,5 +1,5 @@
 <?php
-// 101 – Switching Protocols. This gallery page explains the status; it does not send it.
+// 101 - Switching Protocols. This gallery page explains the status; it does not send it.
 return [
     'code' => '101',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

@@ -1,5 +1,5 @@
 <?php
-// 301 – Moved Permanently. This gallery page explains the status; it does not send it.
+// 301 - Moved Permanently. This gallery page explains the status; it does not send it.
 return [
     'code' => '301',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

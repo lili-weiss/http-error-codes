@@ -1,5 +1,5 @@
 <?php
-// 500 – Internal Server Error: ratloses Monster vor rauchendem Server-Rack.
+// 500 - Internal Server Error: ratloses Monster vor rauchendem Server-Rack.
 return [
     'code' => '500',
     'og'   => '500',

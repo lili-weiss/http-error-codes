@@ -1,5 +1,5 @@
 <?php
-// 308 – Permanent Redirect. This gallery page explains the status; it does not send it.
+// 308 - Permanent Redirect. This gallery page explains the status; it does not send it.
 return [
     'code' => '308',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

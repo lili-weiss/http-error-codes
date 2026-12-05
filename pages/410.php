@@ -1,5 +1,5 @@
 <?php
-// 410 – Gone: Monster mit gepacktem Koffer winkt zum Abschied (mit Abschiedsträne).
+// 410 - Gone: Monster mit gepacktem Koffer winkt zum Abschied (mit Abschiedsträne).
 return [
     'code' => '410',
     'og'   => '410',

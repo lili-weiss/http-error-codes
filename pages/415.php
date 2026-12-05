@@ -1,5 +1,5 @@
 <?php
-// 415 – Unsupported Media Type: Monster versucht eine Schallplatte in einen Dateischlitz zu stecken.
+// 415 - Unsupported Media Type: Monster versucht eine Schallplatte in einen Dateischlitz zu stecken.
 return [
     'code' => '415',
     'stylesheets' => ['/assets/error-scenes.css'],

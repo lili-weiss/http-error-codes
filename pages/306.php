@@ -1,5 +1,5 @@
 <?php
-// 306 – (Unused). This gallery page explains the status; it does not send it.
+// 306 - (Unused). This gallery page explains the status; it does not send it.
 return [
     'code' => '306',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

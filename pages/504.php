@@ -1,5 +1,5 @@
 <?php
-// 504 – Gateway Timeout: gelangweiltes Monster mit Sanduhr (mit Flip-Animation).
+// 504 - Gateway Timeout: gelangweiltes Monster mit Sanduhr (mit Flip-Animation).
 return [
     'code' => '504',
     'og'   => '504',

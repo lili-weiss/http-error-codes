@@ -1,5 +1,5 @@
 <?php
-// 429 – Too Many Requests: überfordertes Monster mit Stoppuhr im Briefregen.
+// 429 - Too Many Requests: überfordertes Monster mit Stoppuhr im Briefregen.
 return [
     'code' => '429',
     'og'   => '429',

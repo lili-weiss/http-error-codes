@@ -1,5 +1,5 @@
 <?php
-// 406 – Not Acceptable: Wählerisches Monster verschmäht das angebotene Daten-Menü.
+// 406 - Not Acceptable: Wählerisches Monster verschmäht das angebotene Daten-Menü.
 return [
     'code' => '406',
     'stylesheets' => ['/assets/error-scenes.css'],

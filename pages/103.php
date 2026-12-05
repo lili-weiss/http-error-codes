@@ -1,5 +1,5 @@
 <?php
-// 103 – Early Hints. This gallery page explains the status; it does not send it.
+// 103 - Early Hints. This gallery page explains the status; it does not send it.
 return [
     'code' => '103',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

@@ -1,5 +1,5 @@
 <?php
-// 418 – I'm a Teapot: gemütliches Teekannen-Monster mit Kännchen-Hütchen, dampfender Teekanne, Teetasse und Keks.
+// 418 - I'm a Teapot: gemütliches Teekannen-Monster mit Kännchen-Hütchen, dampfender Teekanne, Teetasse und Keks.
 return [
     'code' => '418',
     'og'   => '418',

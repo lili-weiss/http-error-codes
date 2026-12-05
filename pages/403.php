@@ -1,5 +1,5 @@
 <?php
-// 403 – Forbidden: strenges Wächter-Monster mit Ritterhelm, Wappenschild und Stopp-Lanze vor Tresortür.
+// 403 - Forbidden: strenges Wächter-Monster mit Ritterhelm, Wappenschild und Stopp-Lanze vor Tresortür.
 return [
     'code' => '403',
     'og'   => '403',

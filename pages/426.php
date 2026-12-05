@@ -1,5 +1,5 @@
 <?php
-// 426 – Upgrade Required: Monster mit Raketenrucksack braucht ein Protokoll-Upgrade.
+// 426 - Upgrade Required: Monster mit Raketenrucksack braucht ein Protokoll-Upgrade.
 return [
     'code' => '426',
     'stylesheets' => ['/assets/error-scenes.css'],

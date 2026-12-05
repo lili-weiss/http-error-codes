@@ -1,5 +1,5 @@
 <?php
-// 202 – Accepted. This gallery page explains the status; it does not send it.
+// 202 - Accepted. This gallery page explains the status; it does not send it.
 return [
     'code' => '202',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

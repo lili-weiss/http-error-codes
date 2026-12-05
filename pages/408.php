@@ -1,5 +1,5 @@
 <?php
-// 408 – Request Timeout: schlafendes Monster mit Schlafmütze, Kissen und Zzz.
+// 408 - Request Timeout: schlafendes Monster mit Schlafmütze, Kissen und Zzz.
 return [
     'code' => '408',
     'og'   => '408',

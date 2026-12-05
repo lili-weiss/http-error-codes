@@ -1,5 +1,5 @@
 <?php
-// 451 – Unavailable For Legal Reasons: Richter-Monster mit flauschiger Perücke, klopfendem Richterhammer, Klangholz und versiegelter Akte.
+// 451 - Unavailable For Legal Reasons: Richter-Monster mit flauschiger Perücke, klopfendem Richterhammer, Klangholz und versiegelter Akte.
 return [
     'code' => '451',
     'og'   => '451',

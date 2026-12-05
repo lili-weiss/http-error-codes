@@ -1,5 +1,5 @@
 <?php
-// 300 – Multiple Choices. This gallery page explains the status; it does not send it.
+// 300 - Multiple Choices. This gallery page explains the status; it does not send it.
 return [
     'code' => '300',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

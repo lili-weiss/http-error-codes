@@ -1,5 +1,5 @@
 <?php
-// 510 – Not Extended: Monster sucht das fehlende Erweiterungsstück für seinen Baukasten.
+// 510 - Not Extended: Monster sucht das fehlende Erweiterungsstück für seinen Baukasten.
 return [
     'code' => '510',
     'stylesheets' => ['/assets/error-scenes.css'],

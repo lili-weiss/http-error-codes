@@ -1,5 +1,5 @@
 <?php
-// 307 – Temporary Redirect. This gallery page explains the status; it does not send it.
+// 307 - Temporary Redirect. This gallery page explains the status; it does not send it.
 return [
     'code' => '307',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

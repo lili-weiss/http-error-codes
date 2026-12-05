@@ -1,5 +1,5 @@
 <?php
-// 206 – Partial Content. This gallery page explains the status; it does not send it.
+// 206 - Partial Content. This gallery page explains the status; it does not send it.
 return [
     'code' => '206',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

@@ -1,5 +1,5 @@
 <?php
-// 304 – Not Modified. This gallery page explains the status; it does not send it.
+// 304 - Not Modified. This gallery page explains the status; it does not send it.
 return [
     'code' => '304',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

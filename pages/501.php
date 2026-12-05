@@ -1,5 +1,5 @@
 <?php
-// 501 – Not Implemented: Erfinder-Monster mit Bauplan neben halbfertigem Roboter.
+// 501 - Not Implemented: Erfinder-Monster mit Bauplan neben halbfertigem Roboter.
 return [
     'code' => '501',
     'og'   => '501',
@@ -146,7 +146,7 @@ return [
             animation: antenna-blink 2s infinite alternate;
         }
 
-        .robot-eye-missing { /* leere Augenfassung – noch nicht eingebaut */
+        .robot-eye-missing { /* leere Augenfassung - noch nicht eingebaut */
             position: absolute;
             width: 12px;
             height: 12px;

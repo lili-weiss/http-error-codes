@@ -1,5 +1,5 @@
 <?php
-// 507 – Insufficient Storage: Monster versucht einen überfüllten Dateikoffer zu schließen.
+// 507 - Insufficient Storage: Monster versucht einen überfüllten Dateikoffer zu schließen.
 return [
     'code' => '507',
     'stylesheets' => ['/assets/error-scenes.css'],

@@ -1,5 +1,5 @@
 <?php
-// 402 – Payment Required: Monster hält ein Sparschwein hoch, Münzen fallen hinein.
+// 402 - Payment Required: Monster hält ein Sparschwein hoch, Münzen fallen hinein.
 return [
     'code' => '402',
     'og'   => '402',

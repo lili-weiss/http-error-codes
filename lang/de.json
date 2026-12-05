@@ -1,7 +1,7 @@
 {
     "common": {
         "lang_label": "Sprache",
-        "meta_description": "HTTP-Statuscodes von 1xx bis 5xx: Unser kleines Monster erklärt Zwischenmeldungen, Erfolge, Weiterleitungen und Fehler – mit Humor und verständlichen technischen Infos.",
+        "meta_description": "HTTP-Statuscodes von 1xx bis 5xx: Unser kleines Monster erklärt Zwischenmeldungen, Erfolge, Weiterleitungen und Fehler - mit Humor und verständlichen technischen Infos.",
         "keywords": "Monster-Galerie, Fehlerseiten, HTTP-Statuscodes, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 421, 422, 423, 424, 425, 426, 428, 429, 431, 451, 500, 501, 502, 503, 504, 505, 506, 507, 508, 510, 511, 100, 101, 102, 103, 104, 200, 201, 202, 203, 204, 205, 206, 207, 208, 226, 300, 301, 302, 303, 304, 305, 306, 307, 308"
     },
     "pages": {
@@ -25,7 +25,7 @@
             "title": "Oje! 404 - Seite nicht gefunden",
             "h2": "Oje! Spurlos verschwunden?",
             "text": [
-                "Unser kleines Detektiv-Monster hat die Karomütze aufgesetzt, die große Lupe gezückt und jede Fußspur verfolgt – doch wo eigentlich eine Seite sein sollte, ist nur noch ein gestricheltes Nichts!",
+                "Unser kleines Detektiv-Monster hat die Karomütze aufgesetzt, die große Lupe gezückt und jede Fußspur verfolgt - doch wo eigentlich eine Seite sein sollte, ist nur noch ein gestricheltes Nichts!",
                 "Für diesen Statuscode hat unser kleines Monster (noch) keine Seite erstellt, daher siehst du diese Seite."
             ],
             "btn": "Bring mich nach Hause",
@@ -37,7 +37,7 @@
             "title": "Kauderwelsch! 400 - Bad Request",
             "h2": "Äh … was steht da?!",
             "text": [
-                "Unser kleines Monster hat extra die Lesebrille aufgesetzt, deinen Zettel dreimal gedreht und sich ratlos am Kopf gekratzt – doch aus diesem Knoten aus schiefen Klammern und Zeichensalat wird hier wirklich niemand schlau!"
+                "Unser kleines Monster hat extra die Lesebrille aufgesetzt, deinen Zettel dreimal gedreht und sich ratlos am Kopf gekratzt - doch aus diesem Knoten aus schiefen Klammern und Zeichensalat wird hier wirklich niemand schlau!"
             ],
             "btn": "Zettel glätten & zurück",
             "info_link": "Was bedeutet 400?",
@@ -75,13 +75,13 @@
             "btn": "Zurück in sicheres Gebiet",
             "info_link": "Warum bin ich ausgesperrt?",
             "modal_title": "Was bedeutet „403 Forbidden“?",
-            "modal_html": "<p>Ein 403-Fehler bedeutet, dass der Server deine Anfrage verstanden hat, dir den Zutritt aber ausdrücklich verweigert – ganz gleich, wie oft du klopfst:</p><ul><li>Dir fehlen die nötigen <strong>Berechtigungen</strong> (z. B. Administrator-Rechte) für genau diesen Bereich.</li><li>Der Zugriff auf ein geschütztes Verzeichnis ist serverseitig grundsätzlich gesperrt.</li><li>Eine Sicherheitsregel oder Firewall blockiert den Zugriff für dein Konto oder deine IP-Adresse.</li></ul><p><strong>Was kannst du tun?</strong><br>Prüfe, ob du mit dem richtigen Konto angemeldet bist. Falls du eigentlich Zugriff auf diesen Bereich haben müsstest, kann dir nur die Administration der Website die nötigen Rechte freischalten.</p>"
+            "modal_html": "<p>Ein 403-Fehler bedeutet, dass der Server deine Anfrage verstanden hat, dir den Zutritt aber ausdrücklich verweigert - ganz gleich, wie oft du klopfst:</p><ul><li>Dir fehlen die nötigen <strong>Berechtigungen</strong> (z. B. Administrator-Rechte) für genau diesen Bereich.</li><li>Der Zugriff auf ein geschütztes Verzeichnis ist serverseitig grundsätzlich gesperrt.</li><li>Eine Sicherheitsregel oder Firewall blockiert den Zugriff für dein Konto oder deine IP-Adresse.</li></ul><p><strong>Was kannst du tun?</strong><br>Prüfe, ob du mit dem richtigen Konto angemeldet bist. Falls du eigentlich Zugriff auf diesen Bereich haben müsstest, kann dir nur die Administration der Website die nötigen Rechte freischalten.</p>"
         },
         "404": {
             "title": "Oje! 404 - Seite nicht gefunden",
             "h2": "Oje! Spurlos verschwunden?",
             "text": [
-                "Unser kleines Detektiv-Monster hat die Karomütze aufgesetzt, die große Lupe gezückt und jede Fußspur verfolgt – doch wo eigentlich deine Seite sein sollte, bleibt nur ein gestricheltes Nichts!"
+                "Unser kleines Detektiv-Monster hat die Karomütze aufgesetzt, die große Lupe gezückt und jede Fußspur verfolgt - doch wo eigentlich deine Seite sein sollte, bleibt nur ein gestricheltes Nichts!"
             ],
             "btn": "Bring mich nach Hause",
             "info_link": "Wo steckt die Seite?",
@@ -108,11 +108,11 @@
             "btn": "Zurück zur Speisekarte",
             "info_link": "Was bedeutet 406?",
             "modal_title": "Was bedeutet „406 Not Acceptable“?",
-            "modal_html": "<p>Der Server kann keine Antwort in einer Form liefern, die deine Anfrage akzeptiert. Über Header wie <code>Accept</code> oder <code>Accept-Language</code> teilt der Client seine Wünsche mit – hier passt keine verfügbare Variante.</p><p><strong>Was kannst du tun?</strong><br>Bei einer API: Prüfe die Accept-Header und erlaube ein angebotenes Format. Als Besucher kannst du den normalen Link zur Seite verwenden oder den Betreiber informieren.</p>"
+            "modal_html": "<p>Der Server kann keine Antwort in einer Form liefern, die deine Anfrage akzeptiert. Über Header wie <code>Accept</code> oder <code>Accept-Language</code> teilt der Client seine Wünsche mit - hier passt keine verfügbare Variante.</p><p><strong>Was kannst du tun?</strong><br>Bei einer API: Prüfe die Accept-Header und erlaube ein angebotenes Format. Als Besucher kannst du den normalen Link zur Seite verwenden oder den Betreiber informieren.</p>"
         },
         "407": {
-            "title": "Ausweis bitte – schon am Eingang! 407 - Proxy Authentication Required",
-            "h2": "Ausweis bitte – schon am Eingang!",
+            "title": "Ausweis bitte - schon am Eingang! 407 - Proxy Authentication Required",
+            "h2": "Ausweis bitte - schon am Eingang!",
             "text": [
                 "Unser Proxy-Monster bewacht die Schranke vor dem eigentlichen Server. Dein Website-Login ist ja nett, aber der kleine Pförtner möchte seinen eigenen Ausweis sehen!"
             ],
@@ -202,7 +202,7 @@
             "title": "Schallplatte im Dateischlitz? 415 - Unsupported Media Type",
             "h2": "Schallplatte im Dateischlitz?",
             "text": [
-                "Unser kleines Monster versucht tapfer, eine Schallplatte in den JSON-Schlitz zu schieben. Die Musik ist bestimmt toll – aber dieses Gerät spielt leider ein anderes Format!"
+                "Unser kleines Monster versucht tapfer, eine Schallplatte in den JSON-Schlitz zu schieben. Die Musik ist bestimmt toll - aber dieses Gerät spielt leider ein anderes Format!"
             ],
             "btn": "Zurück zur Formatauswahl",
             "info_link": "Was bedeutet 415?",
@@ -240,7 +240,7 @@
             "btn": "Teestunde beenden",
             "info_link": "Wann gibt es wieder Kaffee?",
             "modal_title": "Was bedeutet „418 I'm a Teapot“?",
-            "modal_html": "<p>Dieser charmante Statuscode ist ein berühmter Klassiker der Internetgeschichte! Er stammt aus dem offiziellen Aprilscherz-Standard <code>RFC 2324</code> der IETF aus dem Jahr 1998 – dem <em>Hyper Text Coffee Pot Control Protocol</em>.</p><ul><li>Das Protokoll legt fest, dass eine Teekanne höflich mit <code>418</code> ablehnen soll, wenn man versucht, Kaffee mit ihr aufzubrühen.</li><li>Weil Entwicklerinnen und Entwickler weltweit diesen Scherz so sehr ins Herz geschlossen haben, wurde die <code>418</code> später offiziell im HTTP-Standard reserviert.</li></ul><p><strong>Was kannst du tun?</strong><br>Hier ist gar nichts kaputt! Gönn dir eine Tasse Lieblingstee, nimm dir einen Keks von der Untertasse und kehre entspannt zur Galerie zurück.</p>"
+            "modal_html": "<p>Dieser charmante Statuscode ist ein berühmter Klassiker der Internetgeschichte! Er stammt aus dem offiziellen Aprilscherz-Standard <code>RFC 2324</code> der IETF aus dem Jahr 1998 - dem <em>Hyper Text Coffee Pot Control Protocol</em>.</p><ul><li>Das Protokoll legt fest, dass eine Teekanne höflich mit <code>418</code> ablehnen soll, wenn man versucht, Kaffee mit ihr aufzubrühen.</li><li>Weil Entwicklerinnen und Entwickler weltweit diesen Scherz so sehr ins Herz geschlossen haben, wurde die <code>418</code> später offiziell im HTTP-Standard reserviert.</li></ul><p><strong>Was kannst du tun?</strong><br>Hier ist gar nichts kaputt! Gönn dir eine Tasse Lieblingstee, nimm dir einen Keks von der Untertasse und kehre entspannt zur Galerie zurück.</p>"
         },
         "421": {
             "title": "Richtiger Brief, falsche Haustür! 421 - Misdirected Request",
@@ -290,7 +290,7 @@
             "title": "Frühstart, kleines Monster! 425 - Too Early",
             "h2": "Frühstart, kleines Monster!",
             "text": [
-                "Unser Rennmonster ist schon losgehüpft, dabei steht die Startampel noch auf Rot. Erst den sicheren Verbindungsaufbau abwarten – wir wollen deinen Startschuss schließlich nicht doppelt zählen!"
+                "Unser Rennmonster ist schon losgehüpft, dabei steht die Startampel noch auf Rot. Erst den sicheren Verbindungsaufbau abwarten - wir wollen deinen Startschuss schließlich nicht doppelt zählen!"
             ],
             "btn": "Zurück an die Startlinie",
             "info_link": "Was bedeutet 425?",
@@ -329,7 +329,7 @@
             "btn": "Kurz durchatmen & neu laden",
             "info_link": "Warum bin ich geblockt?",
             "modal_title": "Was bedeutet \"429 Too Many Requests\"?",
-            "modal_html": "<p>Dieser Statuscode ist eine bewusste Schutzmaßnahme des Servers – das sogenannte <strong>Rate Limiting</strong>. Gerade wenn im Hintergrund eigene Schnittstellen – etwa eine komplexe Serveranwendung – angebunden sind, ist dieser Schutz extrem wichtig, damit der Server unter der Last nicht zusammenbricht.</p><ul><li>Du hast in sehr kurzer Zeit zu oft geklickt oder die Seite zu schnell mehrfach neu geladen.</li><li>Ein automatisiertes Skript oder ein Plugin in deinem Browser sendet im Hintergrund zu viele Anfragen auf einmal.</li></ul><p><strong>Was kannst du tun?</strong><br>Die Lösung ist denkbar einfach: Abwarten! Das System hebt diese Sperre in der Regel nach einigen Sekunden oder wenigen Minuten automatisch wieder auf.</p>"
+            "modal_html": "<p>Dieser Statuscode ist eine bewusste Schutzmaßnahme des Servers - das sogenannte <strong>Rate Limiting</strong>. Gerade wenn im Hintergrund eigene Schnittstellen - etwa eine komplexe Serveranwendung - angebunden sind, ist dieser Schutz extrem wichtig, damit der Server unter der Last nicht zusammenbricht.</p><ul><li>Du hast in sehr kurzer Zeit zu oft geklickt oder die Seite zu schnell mehrfach neu geladen.</li><li>Ein automatisiertes Skript oder ein Plugin in deinem Browser sendet im Hintergrund zu viele Anfragen auf einmal.</li></ul><p><strong>Was kannst du tun?</strong><br>Die Lösung ist denkbar einfach: Abwarten! Das System hebt diese Sperre in der Regel nach einigen Sekunden oder wenigen Minuten automatisch wieder auf.</p>"
         },
         "431": {
             "title": "Der Hut ist eine Nummer zu groß! 431 - Request Header Fields Too Large",
@@ -376,26 +376,26 @@
             "modal_html": "<p>Ein 501-Fehler bedeutet, dass der Server die Funktionalität, die für deine Anfrage nötig wäre, gar nicht unterstützt - sie ist schlichtweg (noch) nicht implementiert.</p><ul><li><strong>Im Gegensatz zu 405:</strong> Bei 405 kennt der Server die HTTP-Methode, erlaubt sie nur für diese Seite nicht. Bei 501 kann er mit der Methode überhaupt nichts anfangen.</li><li>Es wurde eine sehr exotische oder neue HTTP-Methode verwendet.</li><li>Der Server läuft mit sehr alter oder minimaler Software, die das Feature nicht kennt - oder die Funktion ist noch in Entwicklung.</li></ul><p><strong>Was kannst du tun?</strong><br>Als Besucher kannst du hier leider wenig ausrichten. Versuche es später noch einmal oder informiere den Betreiber der Website - vielleicht ist die Funktion ja bald fertig gebaut.</p>"
         },
         "502": {
-            "title": "Oh nein! 502 - Bad Gateway",
-            "h2": "Verbindung unterbrochen!",
+            "title": "Wackelkontakt! 502 - Bad Gateway",
+            "h2": "Funkenflug in der Zentrale!",
             "text": [
-                "Unser kleines Monster versucht verzweifelt, die Kabel zusammenzustecken, aber der Server im Hintergrund antwortet einfach nicht richtig."
+                "Unser kleines Vermittlungs-Monster hat sich das Headset aufgesetzt und zieht aus Leibeskräften an beiden Kabelenden - doch zwischen Gateway und Hintergrund-Server sprühen gerade nur Funken statt gültiger Daten!"
             ],
-            "btn": "Verbindung neu aufbauen",
-            "info_link": "Was bedeutet dieser Fehler?",
-            "modal_title": "Was bedeutet \"502 Bad Gateway\"?",
-            "modal_html": "<p>Ein 502-Fehler tritt auf, wenn ein Server im Internet als \"Türsteher\" oder Mittelsmann (ein Proxy oder Gateway) arbeitet und versucht, die nötigen Daten von einem anderen Server im Hintergrund abzurufen.</p><ul><li>Der Hintergrund-Server (Upstream) ist gerade dabei neuzustarten oder bekommt ein Update.</li><li>Die Verbindung zwischen den beiden Servern ist blockiert.</li><li>Die Antwort des Hintergrund-Servers war fehlerhaft.</li></ul><p><strong>Was kannst du tun?</strong><br>Oft ist dies nur ein sehr kurzes, temporäres Problem während einer Wartung. Lade die Seite einfach nach ein bis zwei Minuten noch einmal neu.</p>"
+            "btn": "Verbindung neu versuchen",
+            "info_link": "Was bedeutet 502?",
+            "modal_title": "Was bedeutet „502 Bad Gateway“?",
+            "modal_html": "<p>Ein 502-Fehler tritt auf, wenn ein vermittelnder Server (Gateway oder Reverse-Proxy) zwar erreichbar ist, vom zuständigen Hintergrund-Server (Upstream) aber eine ungültige oder abgebrochene Antwort erhält:</p><ul><li>Der Hintergrund-Server startet gerade neu oder spielt ein Update ein.</li><li>Ein Dienst im Hintergrund ist abgestürzt oder antwortet mit fehlerhaften Daten.</li><li>Eine Firewall oder Netzwerkstörung blockiert die Leitung zwischen beiden Servern.</li></ul><p><strong>Was kannst du tun?</strong><br>Häufig handelt es sich nur um einen kurzen Wackelkontakt während eines Neustarts. Warte ein bis zwei Minuten und lade die Seite danach einfach neu.</p>"
         },
         "503": {
             "title": "Wartungsarbeiten! 503 - Service Unavailable",
-            "h2": "Gleich wieder da!",
+            "h2": "Baustelle - gleich wieder da!",
             "text": [
-                "Unser Server-Monster hat sich den Bauhelm aufgesetzt und arbeitet fleißig hinter den Kulissen. Wir führen gerade wichtige Wartungsarbeiten durch und sind in Kürze wieder erreichbar."
+                "Unser fleißiges Bau-Monster hat den Schutzhelm aufgesetzt, Absperrbake, Werkzeugkasten und Pylone aufgestellt und dreht schon eifrig am Schraubenschlüssel. Wir schrauben kurz hinter den Kulissen und sind gleich wieder erreichbar!"
             ],
             "btn": "Seite neu laden",
-            "info_link": "Warum ist die Seite nicht verfügbar?",
-            "modal_title": "Was bedeutet \"503 Service Unavailable\"?",
-            "modal_html": "<p>Dieser Statuscode ist quasi das \"Wegen Umbau geschlossen\"-Schild des Internets. Der Server funktioniert prinzipiell einwandfrei, ist aber aktuell schlichtweg nicht in der Lage, neue Anfragen zu bearbeiten.</p><ul><li>Die Website wird gerade planmäßig gewartet oder es werden wichtige Updates eingespielt.</li><li>Der Server ist durch unerwartet viele Besucher komplett überlastet und braucht eine kurze Pause.</li></ul><p><strong>Was kannst du tun?</strong><br>Die beste Lösung ist hier Geduld. Versuche einfach, die Seite über unseren Button in ein paar Minuten noch einmal neu zu laden. Sobald die Wartungsarbeiten abgeschlossen sind oder der Ansturm nachlässt, ist die Seite wieder da.</p>"
+            "info_link": "Warum wird hier geschraubt?",
+            "modal_title": "Was bedeutet „503 Service Unavailable“?",
+            "modal_html": "<p>Dieser Statuscode ist das offizielle „Wegen Umbau kurz geschlossen“-Schild des Internets. Der Server ist grundsätzlich vorhanden, nimmt aber vorübergehend keine Anfragen an:</p><ul><li>Geplante Wartungsarbeiten oder Software-Updates laufen gerade im Hintergrund.</li><li>Der Server schützt sich bei einem plötzlichen Besucheransturm vor Überlastung.</li></ul><p><strong>Was kannst du tun?</strong><br>Hier hilft ein kleiner Moment Geduld - manchmal verrät der Server technisch sogar im Header <code>Retry-After</code>, wann sich ein neuer Versuch lohnt. Klicke in ein paar Minuten einfach auf „Seite neu laden“.</p>"
         },
         "504": {
             "title": "Zeit abgelaufen! 504 - Gateway Timeout",
@@ -456,7 +456,7 @@
             "title": "Das Erweiterungsstück fehlt! 510 - Not Extended",
             "h2": "Das Erweiterungsstück fehlt!",
             "text": [
-                "Unser kleines Bastel-Monster hat den HTTP-Baukasten fast fertig. Fast. Für diese Anfrage fehlt noch das vorgeschriebene Erweiterungsstück – und die Anleitung dafür liegt schon im Technikmuseum!"
+                "Unser kleines Bastel-Monster hat den HTTP-Baukasten fast fertig. Fast. Für diese Anfrage fehlt noch das vorgeschriebene Erweiterungsstück - und die Anleitung dafür liegt schon im Technikmuseum!"
             ],
             "btn": "Zurück an den Basteltisch",
             "info_link": "Was bedeutet 510?",
@@ -479,7 +479,7 @@
             "title": "Grünes Licht fürs Datenpaket! 100 - Continue",
             "h2": "Grünes Licht fürs Datenpaket!",
             "text": [
-                "Unser kleines Monster schwenkt die grüne Fahne. Die Anfrage sieht bisher gut aus – jetzt darf auch der große Datenkoffer hinterherkommen. Bitte nicht alles auf einmal werfen!"
+                "Unser kleines Monster schwenkt die grüne Fahne. Die Anfrage sieht bisher gut aus - jetzt darf auch der große Datenkoffer hinterherkommen. Bitte nicht alles auf einmal werfen!"
             ],
             "btn": "Zurück zur Monster-Galerie",
             "info_link": "Was bedeutet 100?",
@@ -613,7 +613,7 @@
             "title": "Ein Auftrag, viele Zeugnisse! 207 - Multi-Status",
             "h2": "Ein Auftrag, viele Zeugnisse!",
             "text": [
-                "Unser kleines Listen-Monster hat jede Teilaufgabe einzeln benotet. Ein Haken hier, ein Problem dort – eine Sammelantwort mit lauter kleinen Geschichten. Bitte auch das Kleingedruckte lesen!"
+                "Unser kleines Listen-Monster hat jede Teilaufgabe einzeln benotet. Ein Haken hier, ein Problem dort - eine Sammelantwort mit lauter kleinen Geschichten. Bitte auch das Kleingedruckte lesen!"
             ],
             "btn": "Zurück zur Monster-Galerie",
             "info_link": "Was bedeutet 207?",
@@ -635,7 +635,7 @@
             "title": "Nur die neuen Puzzleteile! 226 - IM Used",
             "h2": "Nur die neuen Puzzleteile!",
             "text": [
-                "Unser kleines Monster liefert die Änderungen statt noch einmal den ganzen Baukasten. Die alte Version hast du ja schon. Ein bisschen einsetzen, ein bisschen zusammensetzen – fertig ist das Datenpuzzle."
+                "Unser kleines Monster liefert die Änderungen statt noch einmal den ganzen Baukasten. Die alte Version hast du ja schon. Ein bisschen einsetzen, ein bisschen zusammensetzen - fertig ist das Datenpuzzle."
             ],
             "btn": "Zurück zur Monster-Galerie",
             "info_link": "Was bedeutet 226?",
@@ -725,7 +725,7 @@
             "title": "Kurzer Umweg, gleiches Gepäck! 307 - Temporary Redirect",
             "h2": "Kurzer Umweg, gleiches Gepäck!",
             "text": [
-                "Unser kleines Kurier-Monster nimmt vorübergehend einen anderen Weg. Der Auftrag und das Datenpaket bleiben dabei genau dieselben. Umziehen auf Probe – aber bitte nichts unterwegs auspacken!"
+                "Unser kleines Kurier-Monster nimmt vorübergehend einen anderen Weg. Der Auftrag und das Datenpaket bleiben dabei genau dieselben. Umziehen auf Probe - aber bitte nichts unterwegs auspacken!"
             ],
             "btn": "Zurück zur Monster-Galerie",
             "info_link": "Was bedeutet 307?",

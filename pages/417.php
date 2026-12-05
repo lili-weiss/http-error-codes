@@ -1,5 +1,5 @@
 <?php
-// 417 – Expectation Failed: Zaubermonster erwartet einen großen Zauber, der Hut bleibt leer.
+// 417 - Expectation Failed: Zaubermonster erwartet einen großen Zauber, der Hut bleibt leer.
 return [
     'code' => '417',
     'stylesheets' => ['/assets/error-scenes.css'],

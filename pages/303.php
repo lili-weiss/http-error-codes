@@ -1,5 +1,5 @@
 <?php
-// 303 – See Other. This gallery page explains the status; it does not send it.
+// 303 - See Other. This gallery page explains the status; it does not send it.
 return [
     'code' => '303',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

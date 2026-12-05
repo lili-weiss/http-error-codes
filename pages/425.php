@@ -1,5 +1,5 @@
 <?php
-// 425 – Too Early: Ungeduldiges Rennmonster wartet auf den sicheren Start.
+// 425 - Too Early: Ungeduldiges Rennmonster wartet auf den sicheren Start.
 return [
     'code' => '425',
     'stylesheets' => ['/assets/error-scenes.css'],

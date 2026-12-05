@@ -1,5 +1,5 @@
 <?php
-// 201 – Created. This gallery page explains the status; it does not send it.
+// 201 - Created. This gallery page explains the status; it does not send it.
 return [
     'code' => '201',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

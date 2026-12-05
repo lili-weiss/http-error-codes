@@ -1,5 +1,5 @@
 <?php
-// 302 – Found. This gallery page explains the status; it does not send it.
+// 302 - Found. This gallery page explains the status; it does not send it.
 return [
     'code' => '302',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

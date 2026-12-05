@@ -1,5 +1,5 @@
 <?php
-// 413 – Content Too Large: gestauchtes Monster unter schwerem Paket.
+// 413 - Content Too Large: gestauchtes Monster unter schwerem Paket.
 return [
     'code' => '413',
     'og'   => '413',

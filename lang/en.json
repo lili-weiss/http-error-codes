@@ -25,7 +25,7 @@
             "title": "Oh no! 404 - Page Not Found",
             "h2": "Oh no! Vanished without a trace?",
             "text": [
-                "Our little detective monster has put on its checkered cap, polished its magnifying glass and followed every footprint – yet where your page should be, there's nothing left but a dotted outline!",
+                "Our little detective monster has put on its checkered cap, polished its magnifying glass and followed every footprint - yet where your page should be, there's nothing left but a dotted outline!",
                 "Our little monster hasn't created a page for this status code (yet), which is why you're seeing this one."
             ],
             "btn": "Take me home",
@@ -37,7 +37,7 @@
             "title": "Gibberish! 400 - Bad Request",
             "h2": "Wait … what does that say?!",
             "text": [
-                "Our little monster even put on its reading glasses, turned your note upside down three times and scratched its head – yet nobody here can make head or tail of this tangle of crooked brackets and scrambled characters!"
+                "Our little monster even put on its reading glasses, turned your note upside down three times and scratched its head - yet nobody here can make head or tail of this tangle of crooked brackets and scrambled characters!"
             ],
             "btn": "Smooth out & go back",
             "info_link": "What does 400 mean?",
@@ -75,13 +75,13 @@
             "btn": "Back to safe territory",
             "info_link": "Why am I locked out?",
             "modal_title": "What does “403 Forbidden” mean?",
-            "modal_html": "<p>A 403 error means the server understood your request, but explicitly refuses to grant access – no matter how politely you knock:</p><ul><li>Your account lacks the required <strong>permissions</strong> (such as administrator rights) for this area.</li><li>Browsing a private directory or protected resource is disabled on the server.</li><li>A security rule or firewall blocks access for your account or IP address.</li></ul><p><strong>What can you do?</strong><br>Make sure you're signed in with the right account. If you believe you should have access to this area, only the website's administrator can grant the necessary permissions.</p>"
+            "modal_html": "<p>A 403 error means the server understood your request, but explicitly refuses to grant access - no matter how politely you knock:</p><ul><li>Your account lacks the required <strong>permissions</strong> (such as administrator rights) for this area.</li><li>Browsing a private directory or protected resource is disabled on the server.</li><li>A security rule or firewall blocks access for your account or IP address.</li></ul><p><strong>What can you do?</strong><br>Make sure you're signed in with the right account. If you believe you should have access to this area, only the website's administrator can grant the necessary permissions.</p>"
         },
         "404": {
             "title": "Oh no! 404 - Page Not Found",
             "h2": "Oh no! Vanished without a trace?",
             "text": [
-                "Our little detective monster has put on its checkered cap, polished its magnifying glass and followed every footprint – yet where your page should be, there's nothing left but a dotted outline!"
+                "Our little detective monster has put on its checkered cap, polished its magnifying glass and followed every footprint - yet where your page should be, there's nothing left but a dotted outline!"
             ],
             "btn": "Take me home",
             "info_link": "Where is the page?",
@@ -111,8 +111,8 @@
             "modal_html": "<p>The server cannot provide a response in a form your request accepts. Headers such as <code>Accept</code> or <code>Accept-Language</code> describe the client's preferences, but none of the available versions match.</p><p><strong>What can you do?</strong><br>For an API, check the Accept headers and allow a supported format. As a visitor, try the normal link to the page or let the website operator know.</p>"
         },
         "407": {
-            "title": "ID, please – at the first gate! 407 - Proxy Authentication Required",
-            "h2": "ID, please – at the first gate!",
+            "title": "ID, please - at the first gate! 407 - Proxy Authentication Required",
+            "h2": "ID, please - at the first gate!",
             "text": [
                 "Our proxy monster guards the barrier in front of the actual server. Your website login is lovely, but this little gatekeeper wants an ID of its own!"
             ],
@@ -240,7 +240,7 @@
             "btn": "End tea time",
             "info_link": "When will there be coffee again?",
             "modal_title": "What does “418 I'm a Teapot” mean?",
-            "modal_html": "<p>This charming status code is a beloved classic of internet history! It originated in the IETF's official 1998 April Fools' standard <code>RFC 2324</code> – the <em>Hyper Text Coffee Pot Control Protocol</em>.</p><ul><li>The protocol states that a teapot must politely refuse with <code>418</code> whenever someone asks it to brew coffee.</li><li>Developers around the world grew so fond of this Easter egg that <code>418</code> was later officially reserved in the HTTP specification.</li></ul><p><strong>What can you do?</strong><br>Nothing is broken here at all! Pour yourself a cup of your favorite tea, help yourself to the biscuit on the saucer and head happily back to the gallery.</p>"
+            "modal_html": "<p>This charming status code is a beloved classic of internet history! It originated in the IETF's official 1998 April Fools' standard <code>RFC 2324</code> - the <em>Hyper Text Coffee Pot Control Protocol</em>.</p><ul><li>The protocol states that a teapot must politely refuse with <code>418</code> whenever someone asks it to brew coffee.</li><li>Developers around the world grew so fond of this Easter egg that <code>418</code> was later officially reserved in the HTTP specification.</li></ul><p><strong>What can you do?</strong><br>Nothing is broken here at all! Pour yourself a cup of your favorite tea, help yourself to the biscuit on the saucer and head happily back to the gallery.</p>"
         },
         "421": {
             "title": "Right letter, wrong doorstep! 421 - Misdirected Request",
@@ -290,7 +290,7 @@
             "title": "False start, little monster! 425 - Too Early",
             "h2": "False start, little monster!",
             "text": [
-                "Our racing monster has already hopped forward, but the starting light is still red. Wait for the secure connection to finish – we don't want to count your starting signal twice!"
+                "Our racing monster has already hopped forward, but the starting light is still red. Wait for the secure connection to finish - we don't want to count your starting signal twice!"
             ],
             "btn": "Back to the starting line",
             "info_link": "What does 425 mean?",
@@ -313,7 +313,7 @@
             "title": "Fill in the small print first! 428 - Precondition Required",
             "h2": "Fill in the small print first!",
             "text": [
-                "Our little monster hands you a form and a pencil. The “Only change if…” field is still empty. No sentence, no stamp – even monster paperwork has standards!"
+                "Our little monster hands you a form and a pencil. The “Only change if…” field is still empty. No sentence, no stamp - even monster paperwork has standards!"
             ],
             "btn": "Back to the forms desk",
             "info_link": "What does 428 mean?",
@@ -329,7 +329,7 @@
             "btn": "Take a breath & reload",
             "info_link": "Why am I blocked?",
             "modal_title": "What does \"429 Too Many Requests\" mean?",
-            "modal_html": "<p>This status code is a deliberate protective measure by the server – known as <strong>rate limiting</strong>. Especially when custom interfaces – such as a complex server application – are connected in the background, this protection is extremely important so the server doesn't collapse under the load.</p><ul><li>You clicked too often in a very short time or reloaded the page too quickly several times.</li><li>An automated script or a plugin in your browser is sending too many requests at once in the background.</li></ul><p><strong>What can you do?</strong><br>The solution is remarkably simple: wait! The system usually lifts this block automatically after a few seconds or minutes.</p>"
+            "modal_html": "<p>This status code is a deliberate protective measure by the server - known as <strong>rate limiting</strong>. Especially when custom interfaces - such as a complex server application - are connected in the background, this protection is extremely important so the server doesn't collapse under the load.</p><ul><li>You clicked too often in a very short time or reloaded the page too quickly several times.</li><li>An automated script or a plugin in your browser is sending too many requests at once in the background.</li></ul><p><strong>What can you do?</strong><br>The solution is remarkably simple: wait! The system usually lifts this block automatically after a few seconds or minutes.</p>"
         },
         "431": {
             "title": "That hat is a size too big! 431 - Request Header Fields Too Large",
@@ -456,7 +456,7 @@
             "title": "The extension piece is missing! 510 - Not Extended",
             "h2": "The extension piece is missing!",
             "text": [
-                "Our little tinkerer has almost finished its HTTP construction kit. Almost. This request still needs the required extension piece – and the instructions are already in a technology museum!"
+                "Our little tinkerer has almost finished its HTTP construction kit. Almost. This request still needs the required extension piece - and the instructions are already in a technology museum!"
             ],
             "btn": "Back to the workbench",
             "info_link": "What does 510 mean?",
@@ -479,7 +479,7 @@
             "title": "Green light for your data! 100 - Continue",
             "h2": "Green light for your data!",
             "text": [
-                "Our little monster is waving the green flag. The request looks good so far – now the big suitcase of data may follow. Please do not throw it all at once!"
+                "Our little monster is waving the green flag. The request looks good so far - now the big suitcase of data may follow. Please do not throw it all at once!"
             ],
             "btn": "Back to the monster gallery",
             "info_link": "What does 100 mean?",
@@ -613,7 +613,7 @@
             "title": "One request, many report cards! 207 - Multi-Status",
             "h2": "One request, many report cards!",
             "text": [
-                "Our little list monster graded every part separately. A check here, a problem there – one response with lots of little stories. Please read the small print too!"
+                "Our little list monster graded every part separately. A check here, a problem there - one response with lots of little stories. Please read the small print too!"
             ],
             "btn": "Back to the monster gallery",
             "info_link": "What does 207 mean?",
@@ -635,7 +635,7 @@
             "title": "Just the new puzzle pieces! 226 - IM Used",
             "h2": "Just the new puzzle pieces!",
             "text": [
-                "Our little monster delivers the changes instead of the whole construction kit again. You already have the old version. Fit a piece here, join a piece there – data puzzle complete."
+                "Our little monster delivers the changes instead of the whole construction kit again. You already have the old version. Fit a piece here, join a piece there - data puzzle complete."
             ],
             "btn": "Back to the monster gallery",
             "info_link": "What does 226 mean?",
@@ -725,7 +725,7 @@
             "title": "A short detour, same luggage! 307 - Temporary Redirect",
             "h2": "A short detour, same luggage!",
             "text": [
-                "Our little courier monster is taking a temporary detour. The job and the data parcel stay exactly the same. A trial move – no unpacking along the way, please!"
+                "Our little courier monster is taking a temporary detour. The job and the data parcel stay exactly the same. A trial move - no unpacking along the way, please!"
             ],
             "btn": "Back to the monster gallery",
             "info_link": "What does 307 mean?",

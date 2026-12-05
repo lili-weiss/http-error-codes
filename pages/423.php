@@ -1,5 +1,5 @@
 <?php
-// 423 – Locked: Monster steckt hinter einer Kette mit großem Vorhängeschloss.
+// 423 - Locked: Monster steckt hinter einer Kette mit großem Vorhängeschloss.
 return [
     'code' => '423',
     'stylesheets' => ['/assets/error-scenes.css'],

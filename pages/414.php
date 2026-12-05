@@ -1,5 +1,5 @@
 <?php
-// 414 – URI Too Long: Monster verheddert sich in einer endlosen Adressrolle.
+// 414 - URI Too Long: Monster verheddert sich in einer endlosen Adressrolle.
 return [
     'code' => '414',
     'stylesheets' => ['/assets/error-scenes.css'],

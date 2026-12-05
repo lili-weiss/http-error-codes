@@ -1,5 +1,5 @@
 <?php
-// 412 – Precondition Failed: Monster entdeckt einen Versionskonflikt auf seiner Prüfliste.
+// 412 - Precondition Failed: Monster entdeckt einen Versionskonflikt auf seiner Prüfliste.
 return [
     'code' => '412',
     'stylesheets' => ['/assets/error-scenes.css'],

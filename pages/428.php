@@ -1,5 +1,5 @@
 <?php
-// 428 – Precondition Required: Monster fordert eine noch leere Voraussetzungskarte.
+// 428 - Precondition Required: Monster fordert eine noch leere Voraussetzungskarte.
 return [
     'code' => '428',
     'stylesheets' => ['/assets/error-scenes.css'],

@@ -1,5 +1,5 @@
 <?php
-// 226 – IM Used. This gallery page explains the status; it does not send it.
+// 226 - IM Used. This gallery page explains the status; it does not send it.
 return [
     'code' => '226',
     'stylesheets' => ['/assets/error-scenes.css', '/assets/status-scenes.css'],

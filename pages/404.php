@@ -1,5 +1,5 @@
 <?php
-// 404 – Not Found: Detektiv-Monster mit Karomütze, schwenkender Lupe, Fußspuren und leerem Seitenumriss.
+// 404 - Not Found: Detektiv-Monster mit Karomütze, schwenkender Lupe, Fußspuren und leerem Seitenumriss.
 return [
     'code' => '404',
     'og'   => '404',

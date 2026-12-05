@@ -1,5 +1,5 @@
 <?php
-// 424 – Failed Dependency: Monster wartet auf eine unterbrochene Dominokette.
+// 424 - Failed Dependency: Monster wartet auf eine unterbrochene Dominokette.
 return [
     'code' => '424',
     'stylesheets' => ['/assets/error-scenes.css'],

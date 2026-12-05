@@ -1,5 +1,5 @@
 <?php
-// 508 – Loop Detected: rennendes Monster im Hamsterrad.
+// 508 - Loop Detected: rennendes Monster im Hamsterrad.
 return [
     'code' => '508',
     'og'   => '508',

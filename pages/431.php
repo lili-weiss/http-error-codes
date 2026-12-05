@@ -1,5 +1,5 @@
 <?php
-// 431 – Request Header Fields Too Large: Monster balanciert einen viel zu hohen Hut aus Headern.
+// 431 - Request Header Fields Too Large: Monster balanciert einen viel zu hohen Hut aus Headern.
 return [
     'code' => '431',
     'stylesheets' => ['/assets/error-scenes.css'],
